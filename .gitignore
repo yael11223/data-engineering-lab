@@ -35,6 +35,7 @@ data/temp/
 
 dbt/target/
 dbt/logs/
+dbt/.user.yml
 
 # ==========================================
 # AIRFLOW
